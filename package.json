@@ -1,0 +1,12 @@
+{
+  "name": "404found-dev",
+  "private": true,
+  "description": "404 Found 스마트폰 외관 검수 앱 - 프론트(frontend) + 백엔드(backend). 이 폴더에서 npm run 으로 프론트를 실행합니다.",
+  "scripts": {
+    "setup": "npm --prefix frontend install",
+    "dev": "npm --prefix frontend run dev --",
+    "dev:clear": "npm --prefix frontend run dev:clear --",
+    "dev:app": "npm --prefix frontend run start --",
+    "typecheck": "npm --prefix frontend run typecheck"
+  }
+}

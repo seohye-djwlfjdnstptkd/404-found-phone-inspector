@@ -1,0 +1,11 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2.7
+pydantic-settings>=2.3
+pillow>=10.3
+numpy>=1.26
+firebase-admin>=6.5
+# AI 모델 서버에서만 필요 (DETECTOR=mock 이면 없어도 실행됨)
+ultralytics>=8.3
+cloudinary>=1.40
